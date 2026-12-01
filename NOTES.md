@@ -6,8 +6,8 @@
 
 局部節略標為「〔略錄〕」，涉及 48 欄。全部位置可在 [ika-zokudan.json](ika-zokudan.json) 的 `coverage.restricted_columns` 查到。
 
-p0004 左面見〈凡例〉，p0006 左面至 p0007 右面為目錄，p0007 左面起上卷。p0056 右面止上卷，左面起下卷並署福岡貞亮湛堂，p0099 右面見卷下終。共帙書籤另見《醫學經要》題，其正文未見於本件館方 101 幅。
+p0004 左面見〈凡例〉，p0006 左面至 p0007 右面為目錄，p0007 左面起上卷。p0056 右面止上卷，左面起下卷並署福岡貞亮湛堂，p0099 右面見卷下終。共帙書籤另見《醫學經要》題，其正文未見於本件館方 101 幅。 v0.1.1 訂正篇題 p0052-L07、p0056-L03、p0058-L06、p0061-R07、p0066-R02、p0068-R10、p0069-L01、p0084-L10、p0090-L06、p0095-L05，另訂正 p0051-R01、p0051-L04、p0051-L05、p0052-L06、p0057-L07、p0062-R01 的局部讀法與旁註。
 
-The prefatory rules appear on p0004L, the contents span p0006L–p0007R, and the main text starts on p0007L. The upper volume ends on p0056R and the lower volume starts on p0056L with Fukuoka’s name. The lower volume ends on p0099R. A case label names another work, Igaku keiyō, whose text does not appear among the 101 canvases of this item.
+The prefatory rules appear on p0004L, the contents span p0006L–p0007R, and the main text starts on p0007L. The upper volume ends on p0056R and the lower volume starts on p0056L with Fukuoka’s name. The lower volume ends on p0099R. A case label names another work, Igaku keiyō, whose text does not appear among the 101 canvases of this item. Version 0.1.1 restores full-size katakana in ten section headings and corrects six other source readings or annotations. The heading p0090L reads 狐著ノ事.
 
 [館方目錄](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000913) · [IIIF 1](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000913/manifest.json)

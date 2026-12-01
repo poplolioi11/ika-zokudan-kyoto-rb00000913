@@ -2,8 +2,8 @@
   "title": "醫家俗談（Ika zokudan）京都大學附屬圖書館藏本 RB00000913",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24724414",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24724546",
+  "version": "0.1.1",
   "historical_author": null,
   "historical_editor": null,
   "publication_date": "2026-12-02",
@@ -8421,7 +8421,7 @@
               "uncertainties": [
                 {
                   "after": null,
-                  "reason": "人名中間認「晢」形近皙。"
+                  "reason": "「晢」原寫上似折下日，與典故中通行人名曾皙有異。"
                 }
               ]
             },
@@ -8522,14 +8522,32 @@
               "id": "L04",
               "kind": "kana-body",
               "text": "下戸ハ僅カニ二三滴口ニソヽゲバ胸ヲトリ身ノ毛竪",
-              "marks": [],
+              "marks": [
+                {
+                  "after": 23,
+                  "kind": "kana",
+                  "form": "□",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
               "id": "L05",
               "kind": "kana-body",
-              "text": "髪顔ハ取タテノ猿ノ如シ強テ一二盞呑セタラバ忽チ",
-              "marks": [],
+              "text": "竪顔ハ取タテノ猿ノ如シ強テ一二盞呑セタラバ忽チ",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "タテ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
               "uncertainties": []
             },
             {
@@ -8569,7 +8587,7 @@
             }
           ],
           "observations": [
-            "左葉首「ヘベシ」接上幅右末「數」。"
+            "左葉首「ヘベシ」接同幅右末「數」。第四欄末「竪」有側添墨，細字待辨；第五欄首見右側小字「タテ」。"
           ]
         }
       ],
@@ -8706,51 +8724,13 @@
               "kind": "kana-body",
               "text": "葛根湯ノ二三方ナラクノミ其他ハ見ヘズ",
               "marks": [],
-              "uncertainties": [
-                {
-                  "after": null,
-                  "reason": "第四至八字待辨，字位在「二三方」之後。"
-                }
-              ]
+              "uncertainties": []
             },
             {
               "id": "L07",
               "kind": "heading",
-              "text": "藥寒熱論",
-              "marks": [
-                {
-                  "after": 1,
-                  "kind": "kana",
-                  "form": "ニ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "ナ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "キ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "藥ニ寒熱ナキノ論",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -9305,17 +9285,8 @@
             {
               "id": "L03",
               "kind": "heading",
-              "text": "治活物事",
-              "marks": [
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "治活物ノ事",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -9519,15 +9490,28 @@
               "text": "人々身ノ皮表如此ナレバ内ノ藏府モ此ノ如シ脾胃論",
               "marks": [
                 {
-                  "after": 6,
+                  "after": 5,
                   "kind": "kana",
                   "form": "ソト",
                   "position": "right",
                   "certainty": "seen",
                   "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "kana",
+                  "form": "ウハ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "表右小注第二讀疑ハ，暫錄ウハ。"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -9552,7 +9536,7 @@
             }
           ],
           "observations": [
-            "第七欄皮表右細字待核，正文照原大字序。"
+            "第七欄「皮」右加細字「ソト」，「表」右添細字似「ウハ」，後者保留疑讀。"
           ]
         }
       ],
@@ -9687,17 +9671,8 @@
             {
               "id": "L06",
               "kind": "heading",
-              "text": "大毒小毒事",
-              "marks": [
-                {
-                  "after": 4,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "大毒小毒ノ事",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -10132,17 +10107,8 @@
             {
               "id": "R07",
               "kind": "heading",
-              "text": "脉事",
-              "marks": [
-                {
-                  "after": 1,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "脉ノ事",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -10268,7 +10234,7 @@
             {
               "id": "R01",
               "kind": "kana-body",
-              "text": "湯脉只浮者與麻黄湯ト云ガ如キ是ナリ脉ハ只大小",
+              "text": "湯脉只浮者與麻黄湯ト云ガ如キ是ナリ脉ハ只大",
               "marks": [],
               "uncertainties": []
             },
@@ -10337,7 +10303,7 @@
             }
           ],
           "observations": [
-            "六脉名首字「小」在相鄰原兩欄下、上均現，兩處俱留。"
+            "右第一欄末「大」接第二欄起「小」，第三字「浮」；六脉名跨欄。"
           ]
         },
         {
@@ -11011,25 +10977,8 @@
             {
               "id": "R02",
               "kind": "heading",
-              "text": "醫學勝劣事",
-              "marks": [
-                {
-                  "after": 4,
-                  "kind": "kana",
-                  "form": "ア",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 4,
-                  "kind": "kana",
-                  "form": "ル",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "醫學勝劣アル事",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -11422,33 +11371,8 @@
             {
               "id": "R10",
               "kind": "heading",
-              "text": "病古今事",
-              "marks": [
-                {
-                  "after": 1,
-                  "kind": "kana",
-                  "form": "ニ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "ナ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 3,
-                  "kind": "kana",
-                  "form": "キ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "病ニ古今ナキ事",
+              "marks": [],
               "uncertainties": []
             }
           ],
@@ -11637,17 +11561,8 @@
             {
               "id": "L01",
               "kind": "heading",
-              "text": "婦人論",
-              "marks": [
-                {
-                  "after": 2,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "婦人ノ論",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -14391,17 +14306,8 @@
             {
               "id": "L10",
               "kind": "heading",
-              "text": "疫癘事",
-              "marks": [
-                {
-                  "after": 2,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "疫癘ノ事",
+              "marks": [],
               "uncertainties": []
             }
           ],
@@ -15403,7 +15309,7 @@
             }
           ],
           "observations": [
-            "右葉上端に小「此」らしき字。左葉は疫癘篇末から〈狐着ノ事〉へ移る。"
+            "右葉上端に小「此」らしき字。左葉は疫癘篇末から〈狐著ノ事〉へ移る。"
           ]
         },
         {
@@ -15463,17 +15369,8 @@
             {
               "id": "L06",
               "kind": "heading",
-              "text": "狐着事",
-              "marks": [
-                {
-                  "after": 2,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "狐著ノ事",
+              "marks": [],
               "uncertainties": []
             },
             {
@@ -15506,7 +15403,7 @@
             }
           ],
           "observations": [
-            "右葉上端に小「此」らしき字。左葉は疫癘篇末から〈狐着ノ事〉へ移る。"
+            "右葉上端に小「此」らしき字。左葉は疫癘篇末から〈狐著ノ事〉へ移る。"
           ]
         }
       ],
@@ -16423,17 +16320,8 @@
             {
               "id": "L05",
               "kind": "heading",
-              "text": "解體事",
-              "marks": [
-                {
-                  "after": 2,
-                  "kind": "kana",
-                  "form": "ノ",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "解體ノ事",
+              "marks": [],
               "uncertainties": []
             },
             {

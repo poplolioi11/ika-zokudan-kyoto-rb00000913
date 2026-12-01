@@ -10,7 +10,7 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "date-released": "2026-12-02",
   "repository-code": "https://github.com/poplolioi11/ika-zokudan-kyoto-rb00000913",
   "url": "https://github.com/poplolioi11/ika-zokudan-kyoto-rb00000913",
@@ -41,5 +41,5 @@
     "醫家俗談",
     "Ika zokudan"
   ],
-  "doi": "10.5281/zenodo.24724414"
+  "doi": "10.5281/zenodo.24724546"
 }
