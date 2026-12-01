@@ -1,0 +1,45 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫家俗談（京都大學藏抄本）轉錄與假名註記 / Ika zokudan (Kyoto University manuscript): Transcription and Kana Annotations",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/ika-zokudan-kyoto-rb00000913",
+  "url": "https://github.com/poplolioi11/ika-zokudan-kyoto-rb00000913",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "江戶時代",
+    "Edo Period",
+    "醫學思想史",
+    "History of Medical Thought",
+    "兒童照護",
+    "Child Care",
+    "流行病史",
+    "History of Epidemics",
+    "精神醫學史",
+    "History of Psychiatry",
+    "醫療民俗",
+    "Medical Folklore",
+    "解剖學史",
+    "History of Anatomy",
+    "日本手稿",
+    "Japanese Manuscripts",
+    "片假名",
+    "Katakana",
+    "醫家俗談",
+    "Ika zokudan"
+  ],
+  "doi": "10.5281/zenodo.24724414"
+}
